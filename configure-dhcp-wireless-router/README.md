@@ -54,7 +54,3 @@ From PC2, all three pings succeeded with 0% packet loss:
 
 DHCP hands out addresses starting from whatever start address is set on the router, so changing the range changes which addresses the PCs get. After changing the router's own IP, the clients had to renew their leases before they picked up the new network.
 
-## Files
-
-- `Configure DHCP on a Wireless Router.pka` is the Packet Tracer activity file
-- `images/ping-test.png` is the ping test screenshot
