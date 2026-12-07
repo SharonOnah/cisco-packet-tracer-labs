@@ -48,7 +48,7 @@ From PC2, all three pings succeeded with 0% packet loss:
 - `ping 192.168.5.126` (PC0)
 - `ping 192.168.5.127` (PC1)
 
-![Ping test from PC2](images/ping-test.png)
+![Ping test from PC2](ping-test.png)
 
 ## What I took from it
 
